@@ -16,3 +16,6 @@
 | `IOMMU`  | heheda  | 完成 |
 |`bti`| heheda| 开始写了|
 |`pmt`|heheda| 开始写了，这是bti的依赖|
+
+# 其他
+heheda: 我开始写 pinned page 相关的东西了
