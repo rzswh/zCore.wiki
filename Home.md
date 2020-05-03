@@ -8,6 +8,7 @@
 | `sys_vmo_get_cache_policy` | rzswh | 完成 |
 | `sys_vmo_create_physical` | rzswh | 完成，暂未测试 |
 | `sys_vmo_create_child` for SLICE | rzswh | 完成，通过测试 |
+| `sys_vmo_create_contiguous` | rzswh | 写完了框架，等待pin的实现 |
 
 
 # kernel object
