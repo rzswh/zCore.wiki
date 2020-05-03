@@ -3,7 +3,8 @@
 | ------------- | ------------- | ------------- |
 | `sys_iommu_create`  | heheda  | 完成 |
 |  `sys_bti_create` | heheda  | 完成 |
-|`sys_bti_pin`| heheda | |
+|`sys_bti_pin`| heheda | 完成 |
+|`sys_bti_unpin`| heheda ||
 | `sys_vmo_set_cache_policy` | rzswh | 部分完成，与未实现调用相关细节没有实现，暂时无法测试 |
 | `sys_vmo_get_cache_policy` | rzswh | 完成 |
 | `sys_vmo_create_physical` | rzswh | 完成，暂未测试 |
@@ -14,9 +15,9 @@
 # kernel object
 | | 占坑者 | 完成情况 |
 | ------------- | ------------- | -------|
-| `IOMMU`  | heheda  | 完成 |
+| `IOMMU`  | heheda  | dummy |
 |`bti`| heheda| 开始写了|
-|`pmt`|heheda| 开始写了，这是bti的依赖|
+|`pmt`|heheda| 开始写了|
 
 # 其他
-heheda: 我开始写 pinned page 相关的东西了
+heheda: 我开始写 pinned page 相关的东西了-写完了，但是没做pin之后其他操作的检查
