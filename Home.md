@@ -3,7 +3,7 @@
 | ------------- | ------------- | ------------- |
 | `sys_iommu_create`  | heheda  | 完成 |
 |  `sys_bti_create` | heheda  | 完成 |
-|`sys_bti_pin`| heheda | 完成 |
+|`sys_bti_pin`| heheda | 完成，写完unpin才能测 |
 |`sys_bti_unpin`| heheda ||
 | `sys_vmo_set_cache_policy` | rzswh | 部分完成，与未实现调用相关细节没有实现，暂时无法测试 |
 | `sys_vmo_get_cache_policy` | rzswh | 完成 |
