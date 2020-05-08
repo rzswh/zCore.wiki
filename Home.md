@@ -21,4 +21,4 @@
 |`pmt`|heheda| 完成|
 
 # 其他
-heheda: 我开始写 pinned page 相关的东西了-写完了，但是没做pin之后其他操作的检查
+heheda: 我准备开始搞interrupt了！
