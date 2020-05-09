@@ -6,9 +6,9 @@
 |`sys_bti_pin`| heheda | 完成  |
 |`sys_pmt_unpin`| heheda | 完成 |
 |`sys_bti_release_quarantine`| heheda | 完成 |
-| `sys_vmo_set_cache_policy` | rzswh | 部分完成，与未实现调用相关细节没有实现，暂时无法测试 |
+| `sys_vmo_set_cache_policy` | rzswh | 完成，通过部分测试 |
 | `sys_vmo_get_cache_policy` | rzswh | 完成 |
-| `sys_vmo_create_physical` | rzswh | 完成，暂未测试 |
+| `sys_vmo_create_physical` | rzswh | 完成，通过测试 |
 | `sys_vmo_create_child` for SLICE | rzswh | 完成，通过测试 |
 | `sys_vmo_create_contiguous` | rzswh | 完成，通过部分测试 |
 
