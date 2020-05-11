@@ -3,9 +3,15 @@
 | ------------- | ------------- | ------------- |
 | `sys_iommu_create`  | heheda  | 完成 |
 |  `sys_bti_create` | heheda  | 完成 |
-|`sys_bti_pin`| heheda | 完成  |
-|`sys_pmt_unpin`| heheda | 完成 |
-|`sys_bti_release_quarantine`| heheda | 完成 |
+| `sys_bti_pin`| heheda | 完成  |
+| `sys_pmt_unpin`| heheda | 完成 |
+| `sys_bti_release_quarantine`| heheda | 完成 |
+| `sys_interrupt_ack`| heheda | 完成 |
+| `sys_interrupt_bind`| heheda | 完成 |
+| `sys_interrupt_create`| heheda | 部分完成 |
+| `sys_interrupt_destroy`| heheda | 完成 |
+| `sys_interrupt_trigger`| heheda | 完成 |
+|` sys_interrupt_wait`| heheda | 完成 |
 | `sys_vmo_set_cache_policy` | rzswh | 完成，通过部分测试 |
 | `sys_vmo_get_cache_policy` | rzswh | 完成 |
 | `sys_vmo_create_physical` | rzswh | 完成，通过测试 |
